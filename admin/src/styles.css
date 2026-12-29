@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color: #1f1410;
+    background-color: #f9f4ed;
+  }
+
+  body {
+    @apply bg-sand font-inter text-dusk antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply border border-[#f0e6d8] bg-white/80 shadow-panel backdrop-blur;
+  }
+
+  .queue-scroll::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .queue-scroll::-webkit-scrollbar-thumb {
+    background: rgba(31, 20, 16, 0.25);
+    border-radius: 999px;
+  }
+
+  .queue-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+.leaflet-container {
+  font-family: "Inter", sans-serif;
+  border-radius: 1.5rem;
+}
+
+.live-dot {
+  @apply inline-block h-2 w-2 rounded-full bg-ember animate-pulse-live;
+}

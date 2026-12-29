@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "GridPulse",
+    "slug": "gridpulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.gridpulse.app"
+    },
+    "plugins": [
+      "expo-location",
+      "expo-image-picker",
+      ["expo-camera", {
+        "cameraPermission": "Allow GridPulse to access your camera"
+      }]
+    ]
+  }
+}
